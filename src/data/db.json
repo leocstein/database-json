@@ -1,0 +1,60 @@
+{
+  "processes": [
+    {
+      "id": "proc-ac5c5c17a5954bd0a937da47e7ac9ed3",
+      "sei_number": "SEI-0001",
+      "title": "Pesquisa Demo",
+      "created_at": "2025-10-20T23:59:11+00:00",
+      "terms": [
+        {
+          "id": "term-2148e36be0c041e1825cc0e684efd74b",
+          "interessado": "João Silva",
+          "unidade": "Unidade X",
+          "bases": [
+            "Base A"
+          ],
+          "start_date": "2024-10-01",
+          "end_date": "2025-09-30",
+          "signed_by": {
+            "solicitante": false,
+            "coordenador": false,
+            "diretor": false
+          },
+          "signed_at": {},
+          "status": "expired"
+        }
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "proc-121ef796b0194bcab55477f90d8725df",
+      "sei_number": "SEI-0002",
+      "title": "Pesquisa Demo",
+      "created_at": "2025-10-21T00:12:44+00:00",
+      "terms": [
+        {
+          "id": "term-080eeb50a27f41189bee5e8dc2860482",
+          "interessado": "Mateus Alves",
+          "unidade": "Unidade Y",
+          "bases": [
+            "Base B"
+          ],
+          "start_date": "2024-10-30",
+          "end_date": "2025-10-30",
+          "signed_by": {
+            "solicitante": false,
+            "coordenador": false,
+            "diretor": false
+          },
+          "signed_at": {},
+          "status": "active"
+        }
+      ],
+      "metadata": {}
+    }
+  ],
+  "databases": [
+    "Base A",
+    "Base B"
+  ]
+}
